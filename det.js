@@ -1,0 +1,1 @@
+const numri=1;
